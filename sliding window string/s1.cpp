@@ -12,7 +12,7 @@ public:
         l++;
      }maxlen=max(maxlen,r-l+1);
  }return maxlen;
-    }
+}
 };
 int main(){
     cout<<maximumLengthSubstring("abasdbaefbbycg");

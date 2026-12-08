@@ -11,7 +11,7 @@ class Stack{
         top=-1;
     }
     void push(int x){
-        if(n-top>1){
+        if(top<n-1){  //if top is less than n-1 you can push
             top++;
             a[top]=x;
         }else cout<<"Stack Overflow"<<endl;
