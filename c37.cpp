@@ -14,7 +14,10 @@ int main() {
     swapElements(a, b);
     swapElements(x, y);
     swapElements(p, q);
+
     cout << "Integers: " << a << " " << b << endl;
     cout << "Floats: " << x << " " << y << endl;
     cout << "Characters: " << p << " " << q << endl;
+
+    return 0;
 }
